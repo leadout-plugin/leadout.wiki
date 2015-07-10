@@ -1,0 +1,3 @@
+LeadOut can't track data across different domains - we know - it's a bit of a bummer... 
+
+The reason is that all the data LeadOut collects is stored the MySQL attached to your WordPress installation, similarly to how most WordPress plugins operate. Unfortunately this makes it impossible to share the data across different subdomains easily without custom code. Each WordPress install runs on it's own set of database tables and plugins don't generally access each other's information.
